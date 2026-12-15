@@ -4,6 +4,6 @@
     "cssclasses": "multitext",
     "tags": "tags",
     "date": "datetime",
-    "categories": "multitext"
+    "categories": "text"
   }
 }

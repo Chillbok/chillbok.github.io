@@ -6,5 +6,8 @@
   "newFileFolderPath": "posts/notes",
   "attachmentFolderPath": "posts/assets",
   "alwaysUpdateLinks": true,
-  "tabSize": 2
+  "tabSize": 2,
+  "userIgnoreFilters": [
+    ".opencode/"
+  ]
 }
