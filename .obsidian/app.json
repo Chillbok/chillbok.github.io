@@ -9,5 +9,6 @@
   "tabSize": 2,
   "userIgnoreFilters": [
     ".opencode/"
-  ]
+  ],
+  "promptDelete": false
 }
